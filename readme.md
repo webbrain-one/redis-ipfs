@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="https://i.imgur.com/8KVnLX3m.png" title="Logo"/>
 </p>
@@ -43,7 +45,7 @@ import { RipDBClient } from '@rip-db/client';
 // Quickstart guide here
 const ripServerUrl = 'https://rip-sandbox.onrender.com';
 
-const rip = new RipClient({ ripServerUrl });
+const rip = new RipDBClient({ ripServerUrl });
 
 ...
 
@@ -121,7 +123,7 @@ const ripServerUrl = 'https://rip-sandbox.onrender.com';
 
 // Enable encryption during client initialization
 // Rip will automatically use lit-js-sdk for encryption
-const rip = new RipClient({ ripServerUrl, enableEncryption: true });
+const rip = new RipDBClient({ ripServerUrl, enableEncryption: true });
 
 ...
 
